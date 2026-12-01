@@ -11,7 +11,8 @@ I'm a student ambassador for my university until September 2027. From July 2027 
 I also take remote part-time work: AI agent setup, automation scripts and dev environments. Reach me on LinkedIn or by email.
 
 **Building**
-
+- **[coffee-shop](https://github.com/seren-wib/coffee-shop)**
+  
 **Shipped**
 
 - **[Stairno Account](https://github.com/seren-wib/account.stairno.com)**
