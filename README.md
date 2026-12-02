@@ -11,15 +11,16 @@ I'm a student ambassador for my university until September 2027. From July 2027 
 I also take remote part-time work: AI agent setup, automation scripts and dev environments. Reach me on LinkedIn or by email.
 
 **Building**
-- **[coffee-shop](https://github.com/seren-wib/coffee-shop)**
-  
+
+- **[seren-infra](https://github.com/seren-wib/seren-infra)** <a href="https://github.com/seren-wib/seren-infra/stargazers"><img src="https://img.shields.io/github/stars/seren-wib/seren-infra?style=flat&label=stars&color=000000" alt="stars" align="absmiddle"></a> - One Kubernetes cluster for all my projects: Google Cloud control plane, homelab workers over Tailscale.
+- **[Coffee Shop](https://github.com/seren-wib/coffee-shop)** <a href="https://github.com/seren-wib/coffee-shop/stargazers"><img src="https://img.shields.io/github/stars/seren-wib/coffee-shop?style=flat&label=stars&color=000000" alt="stars" align="absmiddle"></a> - Led a team of 3 and built the React front-end for a coffee bean shop.
+
 **Shipped**
 
-- **[Stairno Account](https://github.com/seren-wib/account.stairno.com)**
-- **[AI Woowangthon Team 18](https://github.com/woowangthon/WOOWANGTHON_TEAM_18)**
-- **[seren-infra](https://github.com/seren-wib/seren-infra)**
-- **[kibotos-blog](https://github.com/seren-wib/kibotos-blog)**
-  
+- **[Stairno Account](https://github.com/seren-wib/account.stairno.com)** <a href="https://github.com/seren-wib/account.stairno.com/stargazers"><img src="https://img.shields.io/github/stars/seren-wib/account.stairno.com?style=flat&label=stars&color=000000" alt="stars" align="absmiddle"></a> - Solo-built account center and payments API for every Stairno site.
+- **[AI Woowangthon Team 18](https://github.com/woowangthon/WOOWANGTHON_TEAM_18)** <a href="https://github.com/woowangthon/WOOWANGTHON_TEAM_18/stargazers"><img src="https://img.shields.io/github/stars/woowangthon/WOOWANGTHON_TEAM_18?style=flat&label=stars&color=000000" alt="stars" align="absmiddle"></a> - Built the k3s cluster on school lab PCs that ran student projects.
+- **[kibotos-blog](https://github.com/seren-wib/kibotos-blog)** <a href="https://github.com/seren-wib/kibotos-blog/stargazers"><img src="https://img.shields.io/github/stars/seren-wib/kibotos-blog?style=flat&label=stars&color=000000" alt="stars" align="absmiddle"></a> - Rebuilt my tech blog without a starter and moved it onto my own cluster.
+
 **Contributing to**
 
 <!-- Merged upstream PRs only, grouped by repo:
